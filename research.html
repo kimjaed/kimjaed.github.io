@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Jae Deok Kim</title>
+  <meta name="description" content="Physics-guided machine learning for subsurface inversion, imaging the Earth's interior, and natural resource applications.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">Jae Deok Kim</a>
+      <nav aria-label="Main">
+        <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="notebooks.html">Notebooks</a></li>
+        <li><a href="cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <header class="page-head">
+        <h1>Research</h1>
+        <p class="lede">I develop physics-guided machine learning and ensemble inversion methods for geophysical inverse problems. Because the data are indirect, noisy and sparsely sampled, many different subsurface models can fit the observations to within the noise level. The methods return an ensemble of 3D models consistent with the data, and the spread of the ensemble quantifies how well each feature is constrained.</p>
+      </header>
+
+      <section class="topic" aria-labelledby="r1">
+        <div class="text">
+          <h2 id="r1">Physics-guided machine learning</h2>
+          <p>The Neuro-Physical Inverter is a modular framework for uncertainty-quantified inversion. It couples physics-based forward modeling with machine learning: an ensemble of models is first updated toward the data, then a neural network corrects what that update misses (<a href="https://doi.org/10.1109/TGRS.2026.3740359">paper</a>). I tested it on magnetotelluric (MT) field data from a blind geothermal system in Nevada, where it resolved a near-surface clay cap consistent with independent results. MT is an electromagnetic method that uses the natural electric and magnetic fields of the Earth to estimate subsurface electrical resistivity.</p>
+          <p>Current work extends the framework in three directions: full 3D inversion with quantified uncertainty, joint inversion of multiple data types, and generalization to new geologic settings. For the last, ensemble incremental online learning adapts a data-driven inversion to a new geologic setting by augmenting the training catalog. On field data from K&#299;lauea Volcano in Hawaii, it reduced the data misfit at every station.</p>
+        </div>
+        <figure class="figure">
+          <img src="assets/img/dsm1.jpg" alt="Three-dimensional view of the conductor recovered from the Dublin Secret Model 1 benchmark" loading="lazy">
+          <figcaption>A conductor recovered from a magnetotelluric benchmark data set. <a href="notebooks.html#dsm1">See the notebook</a>.</figcaption>
+        </figure>
+      </section>
+
+      <section class="topic" aria-labelledby="r2">
+        <div class="text">
+          <h2 id="r2">Imaging the Earth's interior</h2>
+          <p>I use gravity, magnetic and electromagnetic data to build 3D models of complementary physical properties: density, magnetization and electrical resistivity. Each data type is sensitive to a different property, so combining them in a joint inversion narrows the range of models that fit the data.</p>
+          <p>The notebooks apply the Neuro-Physical Inverter to airborne magnetic, gravity and electromagnetic data over the Mt. Milligan copper&ndash;gold district in British Columbia, and to the Dublin Secret Model 1 magnetotelluric benchmark.</p>
+        </div>
+        <figure class="figure">
+          <img src="assets/img/milligan_magnetics.jpg" alt="Three-dimensional view of the magnetic model at Mt. Milligan" loading="lazy">
+          <figcaption>A magnetic model of the Mt. Milligan district. <a href="notebooks.html#magnetics">See the notebook</a>.</figcaption>
+        </figure>
+      </section>
+
+      <section class="topic no-figure" aria-labelledby="r3">
+        <div class="text">
+          <h2 id="r3">Natural resources</h2>
+          <p>I apply these methods to geothermal energy, critical minerals and groundwater. The Nevada geothermal system above is one field example. For my master's at the University of Houston, I developed a joint inversion of gravity, magnetic and geologic data for mineral exploration in central British Columbia. I practice open science and make my code available for my published work.</p>
+        </div>
+      </section>
+
+      <section class="topic no-figure" aria-labelledby="r4">
+        <div class="text">
+          <h2 id="r4">Tectonics and Earth structure</h2>
+          <p>I use geophysics to address fundamental questions in tectonics, such as the origin of the lithosphere&ndash;asthenosphere boundary. The lithosphere is the rigid outer layer of the Earth, made up of the crust and the uppermost part of the mantle; the more ductile asthenosphere lies beneath it. Using measurements of the natural electric and magnetic fields of the Earth (magnetotellurics), I mapped how electrical resistivity varies in the lithosphere and mantle beneath the northeastern United States, including changes in the mantle along a low-velocity anomaly that had been imaged before (<a href="https://doi.org/10.1029/2025GC012586">paper</a>).</p>
+          <p>I was part of a scientific expedition to the Gofar transform fault on the East Pacific Rise in the South Pacific Ocean. The study found that fluids may regulate the earthquakes that occur along the fault, and we imaged those fluids using electromagnetic methods (<a href="https://doi.org/10.1126/sciadv.adu3661">paper</a>).</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Jae Deok Kim, Cambridge, MA</p>
+      <ul>
+        <li><a href="mailto:kimjd@mit.edu">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=5lNpItIAAAAJ&hl=en">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0001-6861-340X">ORCID</a></li>
+        <li><a href="https://github.com/kimjaed">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

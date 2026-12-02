@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notebooks | Jae Deok Kim</title>
+  <meta name="description" content="Unpublished notebooks applying the Neuro-Physical Inverter to benchmark and real airborne data.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">Jae Deok Kim</a>
+      <nav aria-label="Main">
+        <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="notebooks.html" aria-current="page">Notebooks</a></li>
+        <li><a href="cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <header class="page-head">
+        <h1>Notebooks</h1>
+        <p class="lede">Each notebook applies the Neuro-Physical Inverter to a benchmark or real data set. It returns an ensemble of 3D models, and the spread of the ensemble shows which features of the subsurface the data constrain and which they do not.</p>
+        <p class="aside">The spread of the ensemble is not a calibrated confidence interval in the strict sense. It is a practical and scalable way to produce an ensemble of subsurface models consistent with the observations, in settings where Markov chain Monte Carlo (MCMC) sampling can be prohibitively expensive in a high-dimensional model space.</p>
+      </header>
+
+      <div class="note">
+        <p>This is unpublished work in progress. The code is not public and the notebooks do not include raw data, but each one lists where its data come from. I'm happy to discuss any of it at <a href="mailto:kimjd@mit.edu">kimjd@mit.edu</a>.</p>
+      </div>
+
+      <h2 class="group-title">Benchmark</h2>
+      <p class="group-sub">A published test problem used to compare inversion methods.</p>
+      <ul class="entries">
+        <li class="entry" id="dsm1">
+          <img src="assets/img/dsm1.jpg" alt="Three-dimensional view of a conductor in the Dublin Secret Model 1 ensemble" loading="lazy">
+          <div>
+            <h3>Dublin Secret Model 1</h3>
+            <p class="data">Magnetotelluric benchmark: 100 stations measuring the natural electric and magnetic fields of the Earth at the surface</p>
+            <p class="summary">375 three-dimensional resistivity models instead of one. They all contain a single connected conductor whose top lies near 4.2 km depth. Its bottom and sides are set by the edges of the model grid, not by the data.</p>
+            <a class="open" href="notebooks/npi_dsm1.html">Open the notebook</a>
+          </div>
+        </li>
+      </ul>
+
+      <h2 class="group-title">Field data from Mt. Milligan, British Columbia</h2>
+      <p class="group-sub">Three airborne surveys over the same known copper&ndash;gold deposit.</p>
+      <ul class="entries">
+        <li class="entry" id="magnetics">
+          <img src="assets/img/milligan_magnetics.jpg" alt="Three-dimensional view of the magnetic model at Mt. Milligan" loading="lazy">
+          <div>
+            <h3>Airborne magnetic data</h3>
+            <p class="data">800 3D models of magnetic susceptibility</p>
+            <p class="summary">The data determine the total amount of magnetic material and where the two magnetic highs are, but not how far down the material extends. The models agree most near the surface and differ increasingly with depth.</p>
+            <a class="open" href="notebooks/npi_milligan_magnetics.html">Open the notebook</a>
+          </div>
+        </li>
+        <li class="entry" id="gravity">
+          <img src="assets/img/milligan_gravity.jpg" alt="Three-dimensional view of the density model at Mt. Milligan" loading="lazy">
+          <div>
+            <h3>Airborne gravity data</h3>
+            <p class="data">800 3D models of density contrast</p>
+            <p class="summary">The data determine the total excess mass and the horizontal position of the main gravity high, but not how far down the dense material extends. The models differ increasingly with depth.</p>
+            <a class="open" href="notebooks/npi_milligan_gravity.html">Open the notebook</a>
+          </div>
+        </li>
+        <li class="entry" id="aem">
+          <img src="assets/img/milligan_aem.jpg" alt="Three-dimensional view of the conductivity model at Mt. Milligan" loading="lazy">
+          <div>
+            <h3>Airborne electromagnetic data</h3>
+            <p class="data">800 3D models of electrical conductivity from 168 sounding positions</p>
+            <p class="summary">The data determine the conductance of the upper 311 m (conductivity summed over depth), which is several times higher along the eastern edge of the block than elsewhere. The conductivity of individual layers is much less certain: below the top few tens of metres, the models spread about as widely as the starting assumptions allowed, so layer-by-layer values should be read with caution.</p>
+            <a class="open" href="notebooks/npi_milligan_aem.html">Open the notebook</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Jae Deok Kim, Cambridge, MA</p>
+      <ul>
+        <li><a href="mailto:kimjd@mit.edu">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=5lNpItIAAAAJ&hl=en">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0001-6861-340X">ORCID</a></li>
+        <li><a href="https://github.com/kimjaed">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

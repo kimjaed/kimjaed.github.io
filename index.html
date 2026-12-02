@@ -1,5 +1,144 @@
 <!DOCTYPE html>
-<html>
-<head><title>Jae Deok Kim</title></head>
-<body><h1>Jae Deok Kim</h1><p>Site coming soon.</p></body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jae Deok Kim | Geophysics and machine learning</title>
+  <meta name="description" content="Jae Deok Kim develops physics-guided machine learning and ensemble inversion methods that recover 3D models of the Earth's subsurface with quantified uncertainty.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">Jae Deok Kim</a>
+      <nav aria-label="Main">
+        <ul class="nav">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="notebooks.html">Notebooks</a></li>
+        <li><a href="cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero">
+        <div>
+          <h1>Jae Deok Kim</h1>
+          <p class="role">Postdoctoral Associate, Earth Signals and Systems Group<br>Massachusetts Institute of Technology</p>
+          <p class="statement">I develop physics-guided machine learning and ensemble inversion methods that recover 3D models of the Earth's subsurface with quantified uncertainty from indirect, noisy and sparse geophysical data.</p>
+          <p class="bio">I completed my Ph.D. in Geophysics in the MIT&ndash;WHOI Joint Program under the mentorship of Dr. Rob Evans, as part of the WHOI <a href="https://www2.whoi.edu/site/elecctro/">ELECCTRO</a> group, and Dr. Sai Ravela, in the MIT <a href="https://essg.mit.edu/">Earth Signals and Systems Group</a>. I completed a master's in Geophysics at the University of Houston under the mentorship of Dr. Jiajia Sun.</p>
+          <ul class="links">
+            <li><a href="mailto:kimjd@mit.edu">Email</a></li>
+            <li><a href="https://scholar.google.com/citations?user=5lNpItIAAAAJ&hl=en">Google Scholar</a></li>
+            <li><a href="https://orcid.org/0000-0001-6861-340X">ORCID</a></li>
+            <li><a href="https://github.com/kimjaed">GitHub</a></li>
+          </ul>
+        </div>
+        <div class="portrait">
+          <span class="initials" aria-hidden="true">JK</span>
+          <img src="assets/headshot.jpg" alt="Jae Deok Kim" onerror="this.remove()">
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="inv-h">
+        <div class="prose">
+          <h2 id="inv-h">Geophysical inverse problems</h2>
+          <p>My research focuses on inverse problems, and in particular geophysical inverse problems. An inverse problem works backward from observations to the unknown quantity that produced them. In geophysics, for example, we record gravity, magnetic, electromagnetic or seismic data at or near the surface to estimate subsurface properties such as density, magnetization, electrical resistivity or seismic velocity.</p>
+          <p>The challenge is that geophysical data are noisy and sparsely sampled, and many different subsurface models can fit the observed data to within the expected noise level. The solution is therefore non-unique and uncertain, and a single best-fit model is not enough.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="work-h">
+        <div class="section-head">
+          <h2 id="work-h">Research areas</h2>
+          <a class="more" href="research.html">More on research</a>
+        </div>
+        <div class="themes">
+          <div>
+            <h3>Physics-guided machine learning</h3>
+            <p>Coupling physics-based forward modeling with machine learning. Current work extends this to full 3D inversion with quantified uncertainty, joint inversion of multiple data types, and generalization to new geologic settings.</p>
+          </div>
+          <div>
+            <h3>Imaging the Earth's interior</h3>
+            <p>Using gravity, magnetic and electromagnetic data to build 3D models of complementary physical properties: density, magnetization and electrical resistivity.</p>
+          </div>
+          <div>
+            <h3>Natural resources</h3>
+            <p>Applications in geothermal energy, critical minerals and groundwater. Examples include a blind geothermal system in Nevada and inversion of airborne magnetic, gravity and electromagnetic data over a copper&ndash;gold district in British Columbia.</p>
+          </div>
+          <div>
+            <h3>Tectonics and Earth structure</h3>
+            <p>Using geophysics to address fundamental questions in tectonics, such as the origin of the lithosphere&ndash;asthenosphere boundary. Studies include the mantle beneath the northeastern United States and fluids in an oceanic transform fault.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="recent-h">
+        <div class="section-head">
+          <div>
+            <h2 id="recent-h">The Neuro-Physical Inverter in practice</h2>
+            <p>A modular framework for uncertainty-quantified inversion. It couples physics-based forward modeling with machine learning: an ensemble of models is first updated toward the data, then a neural network corrects what that update misses (<a href="https://doi.org/10.1109/TGRS.2026.3740359">IEEE TGRS paper</a>). These unpublished notebooks apply it to benchmark and field data. Each returns an ensemble of 3D models, and the spread of the ensemble quantifies the uncertainty in the result.</p>
+          </div>
+          <a class="more" href="notebooks.html">All notebooks</a>
+        </div>
+        <ul class="strip">
+          <li><a href="notebooks.html#dsm1">
+            <img src="assets/img/dsm1.jpg" alt="Three-dimensional view of a conductor in the Dublin Secret Model 1 ensemble" loading="lazy">
+            <span class="cap">Dublin Secret Model 1</span>
+            <span class="sub">Benchmark, magnetotelluric</span></a></li>
+          <li><a href="notebooks.html#magnetics">
+            <img src="assets/img/milligan_magnetics.jpg" alt="Three-dimensional view of the magnetic model at Mt. Milligan" loading="lazy">
+            <span class="cap">Mt. Milligan, magnetic</span>
+            <span class="sub">Airborne field data</span></a></li>
+          <li><a href="notebooks.html#gravity">
+            <img src="assets/img/milligan_gravity.jpg" alt="Three-dimensional view of the density model at Mt. Milligan" loading="lazy">
+            <span class="cap">Mt. Milligan, gravity</span>
+            <span class="sub">Airborne field data</span></a></li>
+          <li><a href="notebooks.html#aem">
+            <img src="assets/img/milligan_aem.jpg" alt="Three-dimensional view of the conductivity model at Mt. Milligan" loading="lazy">
+            <span class="cap">Mt. Milligan, electromagnetic</span>
+            <span class="sub">Airborne field data</span></a></li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="papers-h">
+        <div class="section-head">
+          <h2 id="papers-h">Selected papers</h2>
+          <a class="more" href="https://scholar.google.com/citations?user=5lNpItIAAAAJ&hl=en">All publications</a>
+        </div>
+        <ul class="papers">
+          <li>
+            <a class="title" href="https://doi.org/10.1109/TGRS.2026.3740359">The Neuro-Physical Inverter: A Modular Framework for Magnetotelluric Inversion Coupling Ensemble Conditioning with Residual Learning</a>
+            <span class="meta">Kim, Ravela and Evans. IEEE Transactions on Geoscience and Remote Sensing, 2026</span>
+          </li>
+          <li>
+            <a class="title" href="https://doi.org/10.1029/2025GC012586">A Magnetotelluric Study of Mantle Heterogeneities Beneath the Northeastern United States</a>
+            <span class="meta">Kim and Evans. Geochemistry, Geophysics, Geosystems, 2025</span>
+          </li>
+          <li>
+            <a class="title" href="https://doi.org/10.1126/sciadv.adu3661">Evidence for crustal brines and deep fluid infiltration in an oceanic transform fault</a>
+            <span class="meta">Chesley and others, including Kim. Science Advances, 2025</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Jae Deok Kim, Cambridge, MA</p>
+      <ul>
+        <li><a href="mailto:kimjd@mit.edu">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=5lNpItIAAAAJ&hl=en">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0001-6861-340X">ORCID</a></li>
+        <li><a href="https://github.com/kimjaed">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
 </html>
